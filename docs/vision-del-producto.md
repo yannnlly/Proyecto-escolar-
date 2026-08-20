@@ -10,11 +10,11 @@
 
 **Nombre del sistema:**
 
- — Sistema de reservación de clases de Barre y Pilates
+aurafit — Sistema de reservación de clases de Barre y Pilates
 
 **Descripción:**
 
-StudioFit es un sistema que permite a los clientes de un estudio de Barre y Pilates consultar las clases disponibles, conocer sus horarios, instructores y lugares disponibles, y reservar una clase de acuerdo con su disponibilidad. El personal del estudio puede administrar las clases, horarios, capacidad y reservaciones para mantener organizada la agenda y evitar que una clase exceda el número de participantes permitido.
+Aurafit es un sistema que permite a los clientes de un estudio de Barre y Pilates consultar las clases disponibles, conocer sus horarios, instructores y lugares disponibles, y reservar una clase de acuerdo con su disponibilidad. El personal del estudio puede administrar las clases, horarios, capacidad y reservaciones para mantener organizada la agenda y evitar que una clase exceda el número de participantes permitido asimismo evitando sobre vender los cupos 
 
 ---
 
@@ -22,7 +22,7 @@ StudioFit es un sistema que permite a los clientes de un estudio de Barre y Pila
 
 **El problema:**
 
-Actualmente, la reservación de clases de Barre y Pilates puede realizarse mediante mensajes de WhatsApp, llamadas o redes sociales, lo que puede generar confusiones sobre los horarios disponibles, errores al registrar reservaciones y dificultad para saber cuántos lugares quedan en cada clase. Además, el personal del estudio debe revisar y organizar manualmente las reservaciones de los clientes.
+Actualmente, la reservación de clases de Barre y Pilates puede realizarse mediante mensajes de WhatsApp, llamadas o redes sociales, lo que puede generar confusiones sobre los horarios disponibles, errores al registrar reservaciones y dificultad para saber cuántos lugares quedan en cada clase. Además, el personal del estudio debe revisar y organizar manualmente las reservaciones de los clientes en una libreta o en algún documento tipo excel.
 
 **Cómo se resuelve hoy sin el sistema:**
 
